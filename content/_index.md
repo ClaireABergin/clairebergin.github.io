@@ -1,8 +1,8 @@
 ---
 # Leave the homepage title empty to use the site title
 title: ''
-summary: ''
-date: 2022-10-24
+summary: 'Postdoctoral researcher focusing on attributing extreme weather events in Ireland to climate change and communicating the impacts of these weather events, as well as the overarching effects of climate change'
+date: 2026-12-22
 type: landing
 
 sections:
